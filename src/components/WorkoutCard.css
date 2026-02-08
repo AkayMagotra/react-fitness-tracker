@@ -1,0 +1,131 @@
+.workout-card {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+}
+
+.workout-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  border-color: var(--accent-primary);
+}
+
+.workout-card.completed {
+  border-color: var(--accent-primary);
+  background: linear-gradient(135deg, rgba(0, 255, 136, 0.05), rgba(0, 204, 111, 0.05));
+}
+
+.workout-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.workout-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.workout-emoji {
+  font-size: 2rem;
+}
+
+.workout-day {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.workout-type {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.completed-badge {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  color: var(--bg-primary);
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.workout-exercises {
+  margin-bottom: 1.5rem;
+}
+
+.exercise-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.exercise-item:hover {
+  background-color: #222;
+}
+
+.exercise-name {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.exercise-details {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  background: rgba(0, 255, 136, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+}
+
+.no-exercises {
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 1rem;
+  font-style: italic;
+}
+
+.workout-card-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .workout-card {
+    padding: 1rem;
+  }
+
+  .workout-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .workout-day {
+    font-size: 1.1rem;
+  }
+
+  .exercise-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
